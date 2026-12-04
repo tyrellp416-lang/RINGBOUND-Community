@@ -1,14 +1,14 @@
 {
   "project": "RINGBOUND",
   "tagline": "The Living Wrestling Universe",
-  "updated_at": "2026-11-11",
+  "updated_at": "2026-12-04",
   "stage": "In development",
   "release_date": null,
-  "development_focus": "Making every match feel like a story worth telling",
+  "development_focus": "Meaningful wrestling matches and the first steps toward a career",
   "areas": [
     {
       "name": "The Match Experience",
-      "status": "In active development and testing"
+      "status": "First foundation assessment completed; match development continues"
     },
     {
       "name": "Moves & Finishing Moments",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Your Wrestling Career",
-      "status": "Design and early foundations"
+      "status": "Early internal career prototype"
     },
     {
       "name": "Promotions & Living History",
@@ -29,13 +29,16 @@
   ],
   "links": {
     "discord": "https://discord.gg/RkmATFsk",
-    "reddit": "https://www.reddit.com/r/ringboundmmo/"
+    "reddit": "https://www.reddit.com/r/ringboundmmo/",
+    "website": "https://ringbound.net",
+    "progression": "https://ringbound.net/rpe/",
+    "development_journal": "https://ringbound.net/archive/2026-12-04.html"
   },
-  "disclaimer": "AI-first scenario reforecast (November 11, 2026). Working planning scenarios: invite-only match testing 2028; private career/world testing 2029–2030; public connected testing 2030–2032; working 1.0 2031–2033. These are conditional scenarios with accelerated and delayed alternatives, not confirmed launch dates. Applications remain closed.",
+  "disclaimer": "No public playable build, confirmed release date or open tester application. November 11 planning scenarios are historical and have not been recalculated.",
   "timeline_forecast": {
     "as_of": "2026-11-11",
     "type": "provisional_planning_windows",
-    "basis": "Claude Code and Codex are the two AI developers. Owner handles gameplay decisions, approvals and handoffs. GitHub shows substantial source/test/research throughput since qualified Build 36, but no newly promoted gameplay milestone in the measured 40-day window.",
+    "basis": "Historical development review dated November 11, 2026; retained for transparency.",
     "applications_open": false,
     "release_announced": false,
     "private_alpha": {
@@ -70,6 +73,15 @@
       "possible_slip": "after_2033",
       "scope": "Production-ready, trustworthy, supported connected wrestling world"
     },
-    "note": "Exploratory AI-first planning scenarios with low forecast confidence; earlier October 29 estimates are historical. No scheduled alpha, tester invitations, public launch, release authority or application access. Revisit after Issue #197 and verified milestone promotions."
+    "note": "Historical conditional planning scenarios. No scheduled test, release or open applications. No new forecast has been announced."
+  },
+  "latest_milestone": {
+    "date": "2026-12-04",
+    "title": "Match Engine Foundation",
+    "qualified": 27,
+    "total": 27,
+    "percent": 100,
+    "scope_only": true,
+    "url": "https://ringbound.net/rpe/"
   }
 }
