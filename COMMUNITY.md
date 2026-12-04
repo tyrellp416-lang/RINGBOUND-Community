@@ -1,43 +1,26 @@
 # 🎟️ Welcome to Ringside
 
-### You've found RINGBOUND early. Pull up a chair.
+RINGBOUND is being built for people who love wrestling stories: the underdog nobody believed in, the rival who never forgives, the veteran defending a championship and the rookie chasing a first victory.
 
-RINGBOUND is being built for people who love wrestling stories: the monster heel who rules for years, the underdog nobody believed in, the bitter rivalry that outlasts a championship, and the moment an unknown rookie becomes a name everybody knows.
+## Where the crowd gathers
 
-If that sounds like your kind of wrestling, we'd love to hear from you.
+[Join RINGBOUND Discord](https://discord.gg/RkmATFsk) to meet other future players and follow announcements.
 
-## 💬 Where the crowd gathers
+[Join r/ringboundmmo](https://www.reddit.com/r/ringboundmmo/) to discuss ideas and share your wrestling stories.
 
-### [Join the RINGBOUND Discord](https://discord.gg/RkmATFsk)
+## Start the conversation
 
-The best place to meet fellow future players, follow announcements, and talk about the world we're building.
+- What kind of wrestler would you create first?
+- What makes a wrestling match memorable?
+- Would you rather hold a title for years or pull off the upset of a lifetime?
+- What would make the world feel alive between matches?
 
-### [Join r/ringboundmmo](https://www.reddit.com/r/ringboundmmo/)
+Respect other fans and their tastes. Constructive feedback helps us understand the experience people want.
 
-Share your dream wrestling stories, discuss features, and keep up with the project.
+## Follow the journey
 
-## 🎤 Start the conversation
+RINGBOUND is in development. No public playable build, confirmed release date or open tester application has been announced.
 
-A few questions we'd genuinely love your thoughts on:
+[Testing information](PLAYTESTING.md) · [FAQ](FAQ.md) · [Official website](https://ringbound.net)
 
-- **What's the greatest wrestling rivalry you've ever imagined?**
-- **Would you rather hold the championship for 500 days or pull off the upset of a lifetime?**
-- **What kind of wrestler would you create first?**
-- **What would make a wrestling world feel alive between matches?**
-- **Which details make a match feel real to you?**
-
-We want a community full of ideas, opinions, constructive criticism, and a shared love of wrestling. Respect other members and welcome people with different tastes.
-
-## 🥊 Want to help test the game?
-
-We're interested in hearing from future playtesters, including people who know every wrestling hold and people who've never played a wrestling sim before.
-
-**The [tester portal](https://ringbound-testers.vercel.app) is now online with applications closed. Public testing is not open or scheduled yet.** [Here's how to follow future testing news.](PLAYTESTING.md)
-
-## ❓ Curious about the game?
-
-Our [quick FAQ](FAQ.md) answers the essentials without developer-speak.
-
----
-
-**Every Match Matters. Every Decision Echoes. Every Legacy Is Earned.**
+**Every match matters. Every decision echoes. Every legacy is earned.**
