@@ -1,43 +1,35 @@
-# ❓ RINGBOUND: Your Questions, Answered
-
-### New around here? Here's the quick rundown.
+# RINGBOUND | Your questions, answered
 
 ## What is RINGBOUND?
 
-An **upcoming text-driven online wrestling universe** where you create a wrestler, compete in meaningful matches, build a career, and help shape a world with its own ongoing history.
+An upcoming text-driven wrestling world where you create a wrestler, compete in meaningful matches and build a career. The longer-term vision includes a persistent online world with its own history.
 
-## Is it like a traditional wrestling video game?
+## How do I wrestle?
 
-RINGBOUND takes a different approach. **Wrestling is told through text, decisions, and the unfolding story of each match.** The goal is to capture the drama, strategy, and consequences of wrestling without requiring a 3D action game.
+Matches are designed to unfold automatically once they begin. Your wrestler's abilities, preparation and decisions shape the action, which is presented through text.
 
 ## Can I create my own wrestler?
 
-**That's central to the vision.** Your wrestler's abilities, identity, relationships, and career decisions are intended to matter over time.
+That's central to our vision. We want your wrestler's style, abilities, identity and career choices to matter.
 
-## Will there be championships, rivalries, and promotions?
+## Will there be championships and rivalries?
 
-**They're key parts of the planned world.** The goal is for championships to have histories, rivals to remember each other, and promotions to feel like places worth fighting for. Player-owned promotions are part of the longer-term vision.
+Championships, promotions, rivalries and lasting history are part of the planned experience. The complete connected world is still ahead of us.
 
-## Do matches happen instantly?
+## What has been achieved so far?
 
-The planned career experience puts emphasis on being booked, preparing, competing, and living with the consequences. We're also exploring quicker ways to enjoy a match. Details may change before release.
+Our first official Match Engine Foundation assessment qualified 27 of 27 objectives, covering the foundations of wrestling matches. Its 100% score applies only to this assessment, rather than the entire game. [Explore the progression tracker](https://ringbound.net/rpe/).
 
-## Is there a public test I can play?
+An early career prototype is also exploring how to connect wrestler selection, matches and results.
 
-**Not yet.** Our revised planning window for a small invite-only match alpha is **Q4 2028–Q2 2029**; later public connected testing is provisionally **Q2–Q4 2031**, only if ready. These are estimates, not registration dates. **Applications remain closed.** [Read the testing and release outlook.](TIMELINE.md)
+## Can I play now?
 
-## When is RINGBOUND coming out?
+RINGBOUND is in development. No public playable build, confirmed release date or open tester application has been announced.
 
-Our updated **1.0 working target is H2 2032**, with a real risk of slipping into **2033 or later**. This is a **planning forecast, not a guaranteed or scheduled date**. [See what has to happen first.](TIMELINE.md)
+## When is the game coming out?
 
-## Where can I keep up or share ideas?
+We haven't announced a release date. Our [historical timeline](TIMELINE.md) contains earlier planning estimates, while the [roadmap](ROADMAP.md) describes the experience we're working toward.
 
-- [RINGBOUND Discord](https://discord.gg/RkmATFsk)
-- [r/ringboundmmo](https://www.reddit.com/r/ringboundmmo/)
-- [Roadmap](ROADMAP.md)
-- [Testing and release timeline](TIMELINE.md)
-- [Ringside Report](DEVLOG.md)
+## Where can I follow along?
 
----
-
-**Every Match Matters. Every Decision Echoes. Every Legacy Is Earned.**
+[Official website](https://ringbound.net) · [Development journal](DEVLOG.md) · [Roadmap](ROADMAP.md) · [FAQ](FAQ.md) · [Discord](https://discord.gg/RkmATFsk)

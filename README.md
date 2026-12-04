@@ -1,118 +1,64 @@
 <div align="center">
 
-<img src="assets/ringbound-official-icon.jpg" alt="RINGBOUND official red-and-gold wrestling ring emblem" width="190" />
+<img src="assets/ringbound-official-icon.jpg" alt="RINGBOUND wrestling ring emblem" width="190" />
 
 # RINGBOUND
-### THE LIVING WRESTLING UNIVERSE
+### YOUR WRESTLER. YOUR CAREER. YOUR LEGACY.
 
-**Your name is unknown. Your next match could change that.**
+**Every match matters. Every decision echoes. Every legacy is earned.**
 
-*Build a wrestler. Chase the spotlight. Write a legacy the world remembers.*
+A text-driven wrestling world in development, built for fans who love the drama, strategy and history behind every match.
 
-**EVERY MATCH MATTERS. EVERY DECISION ECHOES. EVERY LEGACY IS EARNED.**
-
-[**ENTER THE WORLD**](#welcome-to-ringbound) &nbsp;•&nbsp; [**SEE WHAT'S COMING**](ROADMAP.md) &nbsp;•&nbsp; [**FOLLOW THE JOURNEY**](DEVLOG.md)
-
-[💬 **Join our Discord**](https://discord.gg/RkmATFsk) &nbsp;•&nbsp; [🎤 **Meet us on Reddit**](https://www.reddit.com/r/ringboundmmo/)
-
-*In active development · Community open · Testing estimates published · Applications closed*
+[Explore the world](#what-if-wrestling-remembered-everything) · [Follow development](DEVLOG.md) · [Join Discord](https://discord.gg/RkmATFsk)
 
 </div>
 
 ---
 
-## Welcome to RINGBOUND
+## What if wrestling remembered everything?
 
-**What if a wrestling game remembered everything?**
+An unknown rookie defeats a veteran. A bitter rival stands between you and your first championship. Years later, fans still talk about the match that changed your career.
 
-The upset nobody saw coming. The rival who cost you a championship. The unlikely partnership that turned into a legendary tag team. The title reign that defined an era.
+That's the experience we're building.
 
-**RINGBOUND** is an upcoming **text-driven, persistent online wrestling universe** where you create your own wrestler and build a career in a world shaped by its players.
+Create your wrestler, develop a distinctive style, compete for opportunities and earn a place in a wrestling world with a history of its own.
 
-Your matches become history. Your choices shape your reputation. And the world keeps moving, whether you're standing in the spotlight or fighting to get there.
+## The experience we're building
 
-> **The champion is exhausted. Your rival is watching. The crowd knows something is about to happen.**
->
-> *One opening. One decision. A moment everyone might remember.*
->
-> **What happens next becomes part of your story.**
-
-*That is the experience we're working to create. RINGBOUND is still in development.*
-
-## 👑 The story doesn't end when the bell rings
-
-| **Make a name for yourself** | **Make every match count** |
-| :--- | :--- |
-| Start as a newcomer. Train, grow, and fight to become someone worth booking. | Preparation, decisions, stamina, timing, and your opponent all have a part to play. |
-| **Make allies. Make enemies.** | **Chase championships. Build history.** |
-| Form partnerships, ignite rivalries, and give the wrestling world a reason to talk. | From shocking upsets to dominant title reigns, the moments that matter should live on. |
-
-## 🎙️ A wrestling world that talks back
-
-We're building toward a connected world where:
-
-- **Your reputation follows you.** A big win can open doors. A string of losses can force a new approach.
-- **Wrestlers feel different.** A powerhouse, a technician, and a relentless high-flyer should each have their own path to victory.
-- **Rivalries have roots.** Yesterday's match can create tomorrow's grudge.
-- **Promotions have personalities.** Start small, earn opportunities, and dream of the main event. Player-run promotions are part of the longer-term vision.
-- **Legends are made over time.** Championships, turning points, and unforgettable careers can become the history of the world itself.
-
-*These are the goals guiding RINGBOUND. Some systems are in development now; others are part of the longer-term vision.*
-
-## 📖 Wrestling, told differently
-
-RINGBOUND is **text-first by design**.
-
-Imagine a match where the writing makes you feel the pace changing: a missed finisher, a desperate rope break, a smart counter at exactly the right moment. The drama comes from the contest and its consequences.
-
-We're aiming for a wrestling experience where you care about **who is in the ring, why they're fighting, and what winning would mean.**
-
-## 🚧 What's happening behind the curtain?
-
-We're currently focused on making the matches themselves feel believable and exciting. That includes how wrestlers choose moves, react to fatigue, use the ring, and find chances to win.
-
-| **Right now** | **On the horizon** |
+| Your journey | What it means for you |
 | --- | --- |
-| Match behavior and pacing | Deeper careers and progression |
-| Distinct moves and finishing moments | Promotions and championships |
-| Ringside action and officiating | Long-running rivalries and shared history |
+| **Create your wrestler** | Shape your identity, abilities and wrestling style. |
+| **Prepare for the bell** | Make choices about your approach to the next match. |
+| **Experience unpredictable matches** | Follow the action through text as wrestlers make their own decisions during the contest. |
+| **Build a career** | Work toward bigger opportunities and live with the consequences of victory and defeat. |
+| **Make history** | Our longer-term vision includes rivalries, championships, promotions and lasting records. |
 
-**Everything listed is in development or planned.** Research and internal testing do not mean a feature is ready for players.
+A clever technician should have a different route to victory from a powerful brawler. Every wrestler should feel distinct. Every win should feel earned.
 
-## 📅 When can I play?
+## Where we stand
 
-Our **November 11, 2026 AI-first scenario update** reflects Claude Code and Codex as the project's two AI developers and the owner as the decision/handoff lead. The **working planning scenarios** are **2028** for invite-only match testing, **2029–2030** for private career/world testing, **2030–2032** for public connected testing, and **2031–2033** for connected RINGBOUND 1.0. Accelerated and delayed scenarios, evidence limitations and readiness requirements are in [the full timeline](TIMELINE.md). **No release or test invitation has been announced.**
+**December 4, 2026: our first wrestling foundation milestone is verified.**
 
-These are **estimates, not confirmed dates**. Features must be genuinely ready before each stage opens. **Tester applications are currently closed.**
+We're improving how wrestlers compete on the mat, create openings for finishing moves and react to the action around them. An early career prototype is exploring the journey from choosing a wrestler to experiencing a match and seeing its result.
 
-[**🥊 See the full testing and release outlook**](TIMELINE.md)
+Our first official Match Engine Foundation assessment qualified 27 of 27 objectives, covering the foundations of wrestling matches. Its 100% score applies only to this assessment, rather than the entire game. [Explore the progression tracker](https://ringbound.net/rpe/).
 
-📅 [**Explore the roadmap**](ROADMAP.md) &nbsp;·&nbsp; 📰 [**Read the latest ringside update**](DEVLOG.md)
+The next challenge is turning these foundations into an experience you'll want to return to.
 
-## 🎟️ Want to be there from the beginning?
+[Read the latest development update](https://ringbound.net/archive/2026-12-04.html)
 
-We're building a community of wrestling fans, storytellers, and curious future players.
+## Can I play yet?
 
-**Interested in testing RINGBOUND when opportunities become available?** Come meet the community and follow the announcements. Our [provisional release outlook](TIMELINE.md) explains the expected windows; applications are still closed.
+RINGBOUND is in development. No public playable build, confirmed release date or open tester application has been announced.
 
-**[🥊 Visit the live tester portal](https://ringbound-testers.vercel.app)**
+Follow our [roadmap](ROADMAP.md) and [testing information](PLAYTESTING.md) for future opportunities. Earlier planning estimates are kept in our [historical timeline](TIMELINE.md).
 
-**[🎟️ How to follow future playtests](PLAYTESTING.md)**
+## Find your place at ringside
 
-**[💬 Join the RINGBOUND Discord](https://discord.gg/RkmATFsk)**
+- [Visit Ringbound.net](https://ringbound.net)
+- [Join our Discord](https://discord.gg/RkmATFsk)
+- [Join r/ringboundmmo](https://www.reddit.com/r/ringboundmmo/)
+- [Share your ideas](COMMUNITY.md)
+- [Get answers to your questions](FAQ.md)
 
-**[🎤 Join r/ringboundmmo](https://www.reddit.com/r/ringboundmmo/)**
-
-Have a dream feature or a wild wrestling story in mind? [Start here.](COMMUNITY.md)
-
----
-
-<div align="center">
-
-### YOUR CAREER IS WAITING TO BE WRITTEN.
-
-**Every Match Matters. Every Decision Echoes. Every Legacy Is Earned.**
-
-*RINGBOUND is in active development. Our published timing windows are provisional forecasts, not confirmed dates. No tester applications are open.*
-
-</div>
+**The bell hasn't rung yet. Your story is waiting to be written.**

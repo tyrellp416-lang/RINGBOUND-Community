@@ -1,54 +1,26 @@
-# 🎟️ Interested in Testing RINGBOUND?
+# 🎟️ Your first chance to step into the ring
 
-### Help shape a wrestling world from the beginning.
+We want to hear from wrestling fans who love a good rivalry, a clever counter, an unexpected victory or a career worth following.
 
-Maybe you're the kind of fan who notices when a pinfall feels wrong. Maybe you want to see if a technical wrestler can outsmart a powerhouse. Maybe you just want to create a character and see where the story takes you.
+## Can I sign up?
 
-**Those perspectives could all be valuable when RINGBOUND is ready for outside testing.**
+**Applications are currently closed.** No playable public build or test date has been announced.
 
-## Explore the official tester portal
+You can explore the [tester portal](https://ringbound-testers.vercel.app) to learn about future applications. Joining the community does not guarantee an invitation.
 
-The [**RINGBOUND Tester Portal**](https://ringbound-testers.vercel.app) is now live. You can explore the future application experience, but **submissions remain closed** and no personal details are being collected. Join our Discord for recruitment news.
+## What would an early test look like?
 
-## Where are we now?
+Our goal is a focused wrestling experience that feels understandable and rewarding. Early testing may concentrate on matches before a complete career or online world is available.
 
-**RINGBOUND is in active development.**
+We would love to learn whether you can follow the action, understand why a wrestler won, notice differences between wrestling styles and feel excited to see the next match.
 
-There is **no playable public test and no open tester application** right now. We want to share a build when there is a meaningful experience worth evaluating.
+## Hear about future opportunities
 
-Our **November 11, 2026 conditional AI-first scenarios**, reflecting Claude Code and Codex as the developers, are:
+- [Join Discord](https://discord.gg/RkmATFsk) for announcements.
+- [Follow the Ringside Report](DEVLOG.md).
+- [Visit Ringbound.net](https://ringbound.net).
+- [Join r/ringboundmmo](https://www.reddit.com/r/ringboundmmo/).
 
-- **Private invite-only match alpha:** 2028 working scenario (accelerated H2 2027–H1 2028; later 2029+).
-- **Expanded private career/world testing:** 2029–2030 working scenario; human PvP is not guaranteed.
-- **Public connected testing:** 2030–2032 working scenario, only if secure online and support gates qualify.
-- **RINGBOUND 1.0:** 2031–2033 working scenario, subject to full persistent-world qualification.
+We'll explain supported devices, how to apply and what to expect when a playtest is announced. [Earlier planning estimates](TIMELINE.md) are historical.
 
-[📅 Read the full timeline and testing readiness conditions](TIMELINE.md). These windows are estimates, not dates when signups will open.
-
-## How to hear about future opportunities
-
-1. **[Join our Discord](https://discord.gg/RkmATFsk)** for community news and announcements.
-2. **[Follow r/ringboundmmo](https://www.reddit.com/r/ringboundmmo/)** for discussion and project updates.
-3. **[Keep an eye on the Ringside Report](DEVLOG.md)** as development progresses.
-
-When a test is formally announced, we'll explain how to participate, what devices are supported, and what feedback we're looking for. Joining the community does not guarantee a playtest invitation.
-
-## What makes a great tester?
-
-You don't need to be a programmer. Some of the most useful observations are simple:
-
-- "That comeback felt incredible."
-- "I couldn't tell why my wrestler lost."
-- "The same move happened too many times."
-- "The match told a story I wanted to share."
-- "This part confused me."
-
-We want the finished experience to be understandable, believable, and worth coming back to.
-
----
-
-### The bell hasn't rung yet.
-
-**Come meet the community and be part of the conversation.**
-
-[💬 Join Discord](https://discord.gg/RkmATFsk) · [🎤 Visit Reddit](https://www.reddit.com/r/ringboundmmo/) · [🏠 Back to RINGBOUND](README.md)
+**Until then, share your ideas at ringside.** [Join the conversation](COMMUNITY.md).

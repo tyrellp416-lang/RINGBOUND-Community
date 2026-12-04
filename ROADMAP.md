@@ -1,79 +1,43 @@
 # 🗺️ The Road to RINGBOUND
 
-### From the first bell to a world of wrestling history
+### From your first bell to a world that remembers
 
-**The destination:** a living wrestling universe where the matches are thrilling, careers mean something, and the world remembers what you did.
+This roadmap describes the experience we're building. Availability depends on development and testing.
 
-This is a look at our development journey. We've also published **provisional testing and release windows**, which can shift as we learn what makes RINGBOUND fun and reliable.
+## Chapter One | Make the match matter
 
----
+**Current focus**
 
-## 📅 The estimated road ahead
+Imagine knowing why your wrestler won, why a rival escaped a dangerous hold or why a risky finishing move failed.
 
-| When we're aiming | What we're working toward |
-| --- | --- |
-| **2028 working scenario** (accelerated H2 2027–H1 2028; downside 2029+) | First small invite-only match alpha |
-| **2029–2030 working scenario** (accelerated 2028–2029; downside 2031+) | Expanded private career and early world testing; not necessarily live human PvP |
-| **2030–2032 working scenario** (accelerated 2029–2030; downside 2032+) | Public connected testing only after security, persistence, integrity and support qualification |
-| **2031–2033 working scenario** (accelerated 2030–2031; downside after 2033) | Connected 1.0, only after its full qualification gates |
+We're working on meaningful move choices, fatigue, damage, use of the ring, believable finishes and understandable match stories. Matches are designed to unfold automatically once they begin.
 
-**These are conditional, low-confidence scenarios rather than scheduled launches.** Claude Code and Codex are the project's two AI developers; the owner makes product decisions and coordinates approvals/handoffs. Significant technical output has not yet established a dependable pace for fully qualified milestones. We'll open each stage only when it's ready. **Applications remain closed.**
+Our first official Match Engine Foundation assessment qualified 27 of 27 objectives, covering the foundations of wrestling matches. Its 100% score applies only to this assessment, rather than the entire game. [Explore the progression tracker](https://ringbound.net/rpe/).
 
-[🥊 See the full timeline and readiness requirements](TIMELINE.md)
+## Chapter Two | Build your wrestler
 
-## 🥊 Chapter One: Make the match matter
+**Early exploration**
 
-**Where we're concentrating our work now**
+An early prototype connects choosing a wrestler, experiencing a match and seeing the result.
 
-Before a wrestler can become a legend, stepping into the ring has to mean something.
+Our goal is to give your wrestler a sense of identity and progress, with preparation, results and setbacks that mean something over time. The complete career experience remains in development.
 
-| What we're working on | Why you'll care |
-| --- | --- |
-| **Matches that have a rhythm** | Wrestlers build momentum, tire out, recover, and search for the right opening. |
-| **Moves with personality** | A suplex, a counter, and a finishing move should feel different in the story of a match. |
-| **A real fight for the finish** | A desperate pin, a smart submission, or a count-out should have a believable reason behind it. |
-| **More than four corners** | Ring ropes, the apron, and the ringside floor can create danger and opportunity. |
-| **A referee who matters** | Counts, rope breaks, and rules should be part of the action, not an afterthought. |
-| **Real wrestling identity and strategy** | Editable wrestler creation, learned moves, chain wrestling and scouting-informed Auto Gameplan are approved future designs, not currently public gameplay. |
+## Chapter Three | Let the world remember
 
-These areas are being developed and tested internally. **They are not a list of features available to the public today.**
+**Longer-term vision**
 
-## 🌟 Chapter Two: Build your wrestler
+Rivalries with history. Championships with meaning. Promotions worth fighting for. Careers remembered long after the final bell.
 
-**Career features and progression are part of the wider development journey.**
+We envision a persistent online wrestling world, where player-driven stories and opportunities develop over time. These are planned experiences.
 
-Your wrestling story should take more than a handful of victories to tell.
+## Chapter Four | Welcome players
 
-- **Earn your place.** Start small and work toward bigger opportunities.
-- **Develop a style.** Learn moves, strengthen your abilities, and build an identity.
-- **Prepare for the moment.** Make choices before a match that influence how you approach it.
-- **Face the consequences.** Injuries, setbacks, reputation, and recovery can change the road ahead.
-- **Find your path.** Become a feared specialist, a crowd favorite, an unlikely survivor, or something nobody expected.
+We want early testers to have meaningful matches and useful ways to share feedback. A focused match test can come before the wider connected world.
 
-We want winning to feel earned and growth to feel personal.
+RINGBOUND is in development. No public playable build, confirmed release date or open tester application has been announced.
 
-## 🌍 Chapter Three: Let the world remember
-
-**A longer-term vision for a connected wrestling universe.**
-
-Picture a world where a title isn't just a symbol. It has a history. A promotion has its own identity. Your biggest enemy has reasons to dislike you. And a rookie can become the person everyone else is chasing.
-
-We're designing toward:
-
-- **Promotions and championships** with meaningful places in the world
-- **Alliances, rivalries, and wrestling friendships** that develop over time
-- **Player-driven stories** alongside an evolving wrestling landscape
-- **Historic title reigns and memorable careers** that live beyond a single match
-- **Future player-owned promotions** as part of the long-term direction
-
-## 📣 How you'll hear about progress
-
-We share player-friendly updates when there's something meaningful to tell you. A feature being researched, developed, or internally tested doesn't automatically mean it's finished.
-
-**We have exploratory planning scenarios for private testing, public testing and 1.0, but no confirmed launch or application opening date.** [View the release outlook.](TIMELINE.md)
-
-[📰 Read the development journal](DEVLOG.md) · [🎟️ Interested in playtesting?](PLAYTESTING.md) · [💬 Join Discord](https://discord.gg/RkmATFsk)
+[Testing information](PLAYTESTING.md) · [Historical planning estimates](TIMELINE.md)
 
 ---
 
-*AI-first scenario reforecast updated November 11, 2026. The October 29 forecast is retained as a historical planning baseline. These are planning possibilities, not confirmed launches, tester openings or promised builds.*
+[Official website](https://ringbound.net) · [Development journal](DEVLOG.md) · [Roadmap](ROADMAP.md) · [FAQ](FAQ.md) · [Discord](https://discord.gg/RkmATFsk)
